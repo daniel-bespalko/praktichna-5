@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Анкета перекладача</title>
+</head>
+<body>
+
+<h2>Анкета перекладача</h2>
+
+<p>Оберіть мови, якими ви володієте:</p>
+
+<input type="checkbox" id="ukr"> Українська (+1000)<br>
+<input type="checkbox" id="eng"> Англійська (+1500)<br>
+<input type="checkbox" id="ger"> Німецька (+1200)<br>
+<input type="checkbox" id="fr"> Французька (+1300)<br>
+
+<br>
+
+<button onclick="salary()">Обчислити винагороду</button>
+
+<p id="result"></p>
+
+<script>
+function salary() {
+
+    let sum = 0;
+
+    if(document.getElementById("ukr").checked)
+        sum += 1000;
+
+    if(document.getElementById("eng").checked)
+        sum += 1500;
+
+    if(document.getElementById("ger").checked)
+        sum += 1200;
+
+    if(document.getElementById("fr").checked)
+        sum += 1300;
+
+    document.getElementById("result").innerHTML =
+        "Розмір винагороди: " + sum + " грн";
+}
+</script>
+
+</body>
+</html>
